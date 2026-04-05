@@ -1,0 +1,155 @@
+
+:root {
+    --primary: #7a1f1f;
+    --secondary: #3e2723;
+    --accent: #c49a6c;
+}
+
+/* BANNER */
+.banner {
+    height: 80vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('tokobakery.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+#produk {
+    background-color: #AA8C6E;
+}
+/* Tombol Buy */
+.btn-buy {
+    background-color: #6b3e26;
+    color : white;
+    border : none;
+}
+/* Saat hover */
+.btn-buy:hover {
+    background-color: #5a341f;
+    color: white
+}
+/* Saat ditekan */
+.btn-buy:active {
+    background-color: #4a2b19  !important ;
+    color: white !important ;
+}
+/* saat focus / klik */
+.btn-buy:focus{
+    background-color: #4a2b19 !important ;
+    color: white !important ;
+    box-shadow: none !important ;
+}
+.list-group-item.active{
+    background-color: #6b3e26; 
+    border-color: #6b3e26;
+    color: white;
+}
+
+.list-group-item.active:hover{
+    background-color: #5a341f; 
+    border-color: #5a341f;
+}
+
+.list-group-item{
+    color: #333;
+}
+
+.list-group-item:hover{
+    background-color: #f5e6dc;
+}
+/* FOOTER */
+footer {
+    background-color: var(--secondary);
+    background-color: #AA8C6E;
+}
+
+/* CARD */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.subscribe-section{
+    background-color: #AA8C6E;
+    padding: 40x;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: var(--primary);
+}
+
+.footer {
+    background-color: var(--secondary);
+}
+
+.footer .social-icon {
+    font-size: 1.6rem;
+    color: var(--accent);
+    transition: .3s;
+}
+
+.footer .social-icon:hover {
+    color: #fff;
+}
+
+.text-kafe,
+.text-nav-bawah,
+.text-kontak {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+.btn-primary{
+    background-color:  #5a3e2b
+    
+}
+
+:root {
+    --primary: #7a1f1f;
+    --secondary: #f5e6dc;
+    --accent: #c49a6c;
+    --subscribe-color: #aa6e8f; /* warna subscribe bisa diubah di sini */
+}
+
+/* SUBSCRIBE */
+.subscribe-section{
+    background-color: var(--subscribe-color);
+    padding: 40px;
+}
+.pagination a {
+  background-color: #5a2d0c; /* coklat tua */
+  color: white;
+  padding: 8px 14px;
+  border-radius: 5px;
+  text-decoration: none;
+  margin: 3px;
+}
+
+.pagination a:hover {
+  background-color: #4a2409; /* coklat lebih gelap saat hover */
+}
+.pagination a.active {
+  background-color: #3b1e07;
+}
+.pagination a {
+  background-color: #5a2d0c; /* coklat tua */
+  color: white;
+  padding: 8px 14px;
+  border-radius: 5px;
+  text-decoration: none;
+  margin: 3px;
+}
+
+.pagination a:hover {
+  background-color: #4a2409; /* coklat lebih gelap saat hover */
+}
+.pagination-container {
+  background-color: #8b5a2b; /* coklat seperti background atas */
+  padding: 20px 0;
+}
